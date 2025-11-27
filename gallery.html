@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu + Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" class="nav-item active">Home</a>
+    <a href="#gallery" class="nav-item">Gallery</a>
+    <a href="#" class="nav-item">About Me</a>
+    <a href="#" class="nav-item">Contact</a>
+</nav>
+
+<section id="gallery" class="gallery">
+    <div class="photo-box">Foto 1</div>
+    <div class="photo-box">Foto 2</div>
+    <div class="photo-box">Foto 3</div>
+    <div class="photo-box">Foto 4</div>
+    <div class="photo-box">Foto 5</div>
+    <div class="photo-box">Foto 6</div>
+</section>
+
+<script>
+    const items = document.querySelectorAll('.nav-item');
+
+    items.forEach(item => {
+        item.addEventListener('click', () => {
+            items.forEach(i => i.classList.remove('active'));
+            item.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
